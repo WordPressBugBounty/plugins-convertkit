@@ -1,9 +1,9 @@
 <?php return array(
     'root' => array(
         'name' => 'convertkit/convertkit-wordpress',
-        'pretty_version' => '3.5.7',
-        'version' => '3.5.7.0',
-        'reference' => 'a7aa3092e43e052e2e4865bcc4fb648a64c7a074',
+        'pretty_version' => '3.5.8',
+        'version' => '3.5.8.0',
+        'reference' => '54e2789b33bffe0177ae625fba98edaa89430d92',
         'type' => 'project',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -11,9 +11,9 @@
     ),
     'versions' => array(
         'convertkit/convertkit-wordpress' => array(
-            'pretty_version' => '3.5.7',
-            'version' => '3.5.7.0',
-            'reference' => 'a7aa3092e43e052e2e4865bcc4fb648a64c7a074',
+            'pretty_version' => '3.5.8',
+            'version' => '3.5.8.0',
+            'reference' => '54e2789b33bffe0177ae625fba98edaa89430d92',
             'type' => 'project',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),
